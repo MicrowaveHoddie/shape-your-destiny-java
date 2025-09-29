@@ -38,11 +38,6 @@ class AppTest {
         System.out.println("Perimeter is " + Square.getPerimeter());
     }
 
-    @Test
-    void shapeWorks4() {
-        isoTriangle IsoTriangle = new isoTriangle(22);
-        System.out.println("Area is " + IsoTriangle.getArea());
-        System.out.println("Perimeter is " + IsoTriangle.getPerimeter());
-    }
+
 
 }

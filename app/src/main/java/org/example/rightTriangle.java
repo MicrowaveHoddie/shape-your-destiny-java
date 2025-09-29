@@ -1,6 +1,6 @@
 package org.example;
 
-public class rightTriangle extends shape {
+public class rightTriangle extends shape implements polygon {
     private static double base;
     private static double height;
 
@@ -20,5 +20,9 @@ public class rightTriangle extends shape {
         return base + height + hypotenuse;
     }
 
+    @Override
+    public int numberOfSides(){
+        return 4;
+    }
 
 }

@@ -1,6 +1,6 @@
 package org.example;
 
-public class rectangle extends shape{
+public class rectangle extends shape implements polygon{
     private double width;
     private double height;
 
@@ -18,4 +18,10 @@ public class rectangle extends shape{
     double getPerimeter() {
         return width + height;
     }
+
+    @Override
+    public int numberOfSides(){
+        return 4;
+    }
+
 }

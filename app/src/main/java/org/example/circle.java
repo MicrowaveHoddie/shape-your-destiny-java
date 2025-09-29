@@ -16,4 +16,9 @@ public class circle extends shape {
     public double getPerimeter() {
         return 2 * Math.PI * radius;
     }
+
+//    @Override
+//    public int numberOfSides(){
+//        return 0;
+//    }
 }
